@@ -4,3 +4,5 @@ Events, Identified events
 Conversation
 Attachment reuse
 Messenger Extension
+
+Rozdělení instalace get started buttonu, persistent menu, ... a běhu serveru. Ideálně pomocí scripts v package.json (??)
